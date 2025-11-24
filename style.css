@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+.container {
+  background: radial-gradient(circle at top, #333, #000);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.piano {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 50px;
+  border: 1px solid #c5c5c5;
+  border-radius: 8px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+}
+
+.key {
+  width: 70px;
+  height: 200px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 10px;
+}
+
+.key.active {
+  background: #d8d8d8;
+  transform: translateY(4px);
+  box-shadow: 0 0 0 rgba(32, 32, 32, 0);
+  transition: background-color 0.05s ease, box-shadow 0.05s ease;
+}
